@@ -1,13 +1,9 @@
 {
+  "framework": null,
+  "installCommand": "",
   "buildCommand": "",
   "outputDirectory": "build/web",
-  "routes": [
-    {
-      "handle": "filesystem"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/index.html"
-    }
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
