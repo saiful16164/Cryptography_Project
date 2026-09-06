@@ -12,7 +12,7 @@ An interactive, HackerRank-inspired web application built with **Flutter Web** d
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](#)
 [![Vercel](https://img.shields.io/badge/Deploy-Live%20on%20Vercel-00EA64?style=for-the-badge&logo=vercel&logoColor=black)](https://cryptography-project-black.vercel.app/)
 
-[**🚀 Launch Live Web App »**](https://cryptography-project-black.vercel.app/) · [**Explore Features**](#-core-cryptosystems) · [**Architecture**](#-architecture--project-structure) · [**Quickstart**](#-getting-started)
+[**🚀 Launch Live Web App »**](https://cryptography-project-black.vercel.app/) · [**Portfolio Case Study »**](PORTFOLIO.md) · [**Explore Features**](#-core-cryptosystems) · [**Architecture**](#-architecture--project-structure) · [**Quickstart**](#-getting-started)
 
 </div>
 
